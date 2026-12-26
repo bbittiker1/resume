@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Brad Bittiker – Senior Software Engineer</title>
+<meta name="description" content="Resume of Brad Bittiker, senior full stack software engineer.">
+<style>
+  :root { --ink: #1f2933; --muted: #56616d; --accent: #0b5cad; --rule: #d5dbe1; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: #eef1f4; color: var(--ink);
+    font: 15px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  }
+  main { max-width: 860px; margin: 32px auto; padding: 48px 56px; background: #fff; box-shadow: 0 2px 10px rgba(0,0,0,.12); }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover, a:focus { text-decoration: underline; }
+  h1 { margin: 0; font-size: 32px; line-height: 1.15; }
+  .title { margin: 2px 0 8px; font-size: 18px; color: var(--accent); }
+  .contact { display: flex; flex-wrap: wrap; gap: 2px 20px; margin: 0; padding: 0; list-style: none; }
+  h2 {
+    margin: 26px 0 10px; padding-bottom: 4px; border-bottom: 1px solid var(--rule);
+    font-size: 17px; color: var(--accent);
+  }
+  h3 { margin: 0; font-size: 16px; }
+  h4 { margin: 12px 0 2px; font-size: 15px; }
+  p { margin: 0 0 8px; }
+  ul { margin: 4px 0 0; padding-left: 20px; }
+  li { margin-bottom: 4px; }
+  .job { margin-bottom: 16px; }
+  .job-head { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 16px; }
+  .meta { color: var(--muted); }
+  .skills { display: grid; grid-template-columns: 150px 1fr; gap: 4px 16px; margin: 0; }
+  .skills dt { font-weight: 600; }
+  .skills dd { margin: 0; }
+  @media (max-width: 640px) {
+    main { margin: 0; padding: 24px 20px; box-shadow: none; }
+    .skills { grid-template-columns: 1fr; gap: 0; }
+    .skills dd { margin-bottom: 8px; }
+  }
+  @page { size: letter; margin: 0.5in 0.6in; }
+  @media print {
+    body { background: #fff; font-size: 9.2pt; line-height: 1.32; }
+    main { max-width: none; margin: 0; padding: 0; box-shadow: none; }
+    h1 { font-size: 22pt; } .title { font-size: 13pt; } h2 { font-size: 11.5pt; margin: 10pt 0 5pt; }
+    h3 { font-size: 10pt; } h4 { font-size: 9.5pt; margin-top: 6pt; } .job { margin-bottom: 7pt; } li { margin-bottom: 2pt; }
+    h2, h3, h4, .job-head { break-after: avoid; }
+    li, .short { break-inside: avoid; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Brad Bittiker</h1>
+    <p class="title">Senior Software Engineer</p>
+    <ul class="contact">
+      <li><a href="mailto:bbittiker@gmail.com">bbittiker@gmail.com</a></li>
+      <li><a href="tel:+16504500210">(650) 450-0210</a></li>
+      <li><a href="https://github.com/bbittiker1">github.com/bbittiker1</a></li>
+    </ul>
+  </header>
+
+  <section>
+    <h2>Summary</h2>
+    <p>Full stack engineer who builds and ships consumer security products, from Go microservices and React/Next.js
+    applications to the pipelines, infrastructure and load tests behind them. At McAfee since 2011, with work spanning
+    cloud, web, desktop and mobile. Experienced in every phase of the software life cycle.</p>
+  </section>
+
+  <section>
+    <h2>Technologies</h2>
+    <dl class="skills">
+      <dt>Languages</dt><dd>TypeScript, JavaScript, Go, Python, Swift, Dart, SQL, Bash; earlier: Java, C#, C++, <span style="white-space: nowrap">Objective-C</span></dd>
+      <dt>Front end</dt><dd>React, Next.js, Tailwind CSS, Material UI, Electron, Flutter, SwiftUI</dd>
+      <dt>Back end</dt><dd>Node.js, REST and OpenAPI, Socket.IO, GORM, Drizzle ORM, OAuth/JWT, Okta, Kafka</dd>
+      <dt>Data</dt><dd>PostgreSQL, MySQL, SQLite, DynamoDB, Cassandra, Databricks (Mosaic AI, Delta Lake, AI/BI dashboards)</dd>
+      <dt>Cloud and DevOps</dt><dd>AWS (S3, KMS, IAM, SSM, ECR, EC2), Cloudflare Workers, Docker, Kubernetes, Helm, Terragrunt, GitHub Actions, Harness, Grafana</dd>
+      <dt>Testing and quality</dt><dd>Vitest, Playwright, React Testing Library, Go test, k6, Postman, SonarQube</dd>
+      <dt>AI-assisted work</dt><dd>Claude Code for design specs, implementation, testing and review</dd>
+    </dl>
+  </section>
+
+  <section>
+    <h2>Experience</h2>
+
+    <article class="job">
+      <div class="job-head">
+        <h3>Senior Software Engineer, <a href="https://www.mcafee.com">McAfee</a></h3>
+        <span class="meta">May 2011 – Present</span>
+      </div>
+
+      <h4>Recent work (2024 – present)</h4>
+      <ul>
+        <li>Lead contributor to a Go microservice that lets iOS and Android apps upload diagnostic logs straight to S3
+          through presigned URLs, with KMS encryption, JWT authentication and PostgreSQL metadata. Work covered the API,
+          Helm charts, Harness pipelines, Grafana dashboards and k6 load tests.</li>
+        <li>Built the companion Next.js and TypeScript log viewer, where support analysts search, decrypt and filter
+          customer logs. Added Okta sign-in and Vitest and Playwright test suites.</li>
+        <li>Integrated a third-party personal data exposure scan into a Go identity verification service. Added encrypted
+          session tokens, replay protection and passcode attempt limits to meet security requirements, plus telemetry,
+          OpenAPI documentation and a load test harness.</li>
+        <li>Added batch delete and partitioned-table endpoints to a Go and PostgreSQL service behind email scam detection,
+          with unit tests and k6 load tests.</li>
+        <li>Built an SDK license server that generates, verifies and manages partner license files, and later moved it to
+          Next.js and TypeScript. Uses MySQL, Okta, Docker, and GitHub Actions builds to AWS.</li>
+        <li>Built the Databricks dashboard McAfee management uses to track app ratings, reviews and revenue across the Apple
+          App Store and Google Play. Started it as a Next.js proof of concept, then migrated it to a Databricks Mosaic AI
+          workspace with scheduled Python jobs, Delta tables, SQL and interactive visualizations.</li>
+        <li>Developed offline desktop log decryption tools for macOS and Windows in Electron and Flutter, with keys held in
+          the operating system's secure storage.</li>
+        <li>Built SwiftUI apps for testing and prototyping iOS and macOS security features, including VPN and protection
+          score.</li>
+      </ul>
+
+      <h4>Earlier work (2011 – 2020)</h4>
+      <ul>
+        <li>Designed and built a Node.js server that reads Apache Kafka topics and persists them to AWS DynamoDB
+          (<a href="https://github.com/bbittiker1/kafka-connector">Kafka Connector</a>).</li>
+        <li>Designed and built web services giving clients access to Secure Home Platform management APIs, using Python,
+          Tornado, JSON Web Tokens, Memcached and Docker.</li>
+        <li>Created a React, Node.js and PostgreSQL dashboard for IoT researchers analyzing anomalies in Secure Home
+          Platform, replacing a legacy Flask application.</li>
+        <li>Created a C++ and Gearman wrapper for the Global Threat Intelligence database that handled bulk queries at more
+          than 20,000 queries per second.</li>
+        <li>Extended the Safe Family web services in Python, Tornado and Cassandra, with automated tests and JMeter
+          performance testing.</li>
+        <li>Automated internal deployments with Gulp, shell scripts and Node.js to build and launch Docker containers.</li>
+        <li>Collaborated on a proof of concept for lightweight router-to-cloud communication in C and Go.</li>
+        <li>Built front-end features for a lightweight cloud antivirus product with JavaScript, Node.js and Socket.IO.</li>
+        <li>Helped deliver McAfee's first Windows 8 store application, the SiteAdvisor Safari extension, and features for
+          LiveSafe and Family Protection on macOS and Android.</li>
+        <li>Won the McAfee Geekathon as part of a team whose application checked whether a user's identity was for sale on
+          dark web sites.</li>
+      </ul>
+    </article>
+
+    <article class="job short">
+      <div class="job-head">
+        <h3>Software Engineer Consultant, 1020 Placecast (later Ericsson Emodo)</h3>
+        <span class="meta">July 2010 – May 2011 | San Francisco, CA</span>
+      </div>
+      <ul><li>Added features to and supported a location-based mobile marketing, advertising and content management platform
+        using Java, Spring, Hibernate and PostgreSQL.</li></ul>
+    </article>
+
+    <article class="job short">
+      <div class="job-head">
+        <h3>Software Developer (Contract), Edusoft</h3>
+        <span class="meta">August 2005 – May 2006 | San Francisco, CA</span>
+      </div>
+      <ul><li>Developed Java web applications with Spring, JSP and Oracle, moved parts of the application to Hibernate and
+        Spring MVC, and built reporting with JasperReports and XSL-FO.</li></ul>
+    </article>
+
+    <article class="job short">
+      <div class="job-head">
+        <h3>Software Developer (Contract), QuinStreet</h3>
+        <span class="meta">March 2005 – August 2005 | Foster City, CA</span>
+      </div>
+      <ul><li>Developed Java e-commerce applications with Spring, Struts, Hibernate, Oracle and SQL Server on JBoss and
+        WebLogic.</li></ul>
+    </article>
+
+    <article class="job short">
+      <div class="job-head">
+        <h3>Software Developer, <a href="https://www.intuit.com">Intuit</a></h3>
+        <span class="meta">February 2002 – March 2005 | Mountain View, CA</span>
+      </div>
+      <ul>
+        <li>Designed, built, deployed and supported the Pay Decision Tool, a performance evaluation and rewards application
+          used by all Intuit managers (Java, Struts, PL/SQL).</li>
+        <li>Re-engineered the TalentTrack recruiting application, moving it from QuickBase to SQL Server with ASP.NET and
+          C#.</li>
+        <li>Built a tool that turned managers' input into LDAP searches and exported results to Excel, PDF and HTML, and
+          converted the internal job search pages to Java and JSP.</li>
+      </ul>
+    </article>
+
+    <article class="job short">
+      <div class="job-head">
+        <h3>Software Developer, Rentals.com</h3>
+        <span class="meta">November 2000 – March 2002 | Redwood Shores, CA</span>
+      </div>
+      <ul><li>Built online property management and rental listing features in Java, JSP and PL/SQL, and an XML data feed to
+        parent company ApartmentGuide.com.</li></ul>
+    </article>
+
+    <article class="job short">
+      <div class="job-head">
+        <h3>Software Developer, GA Sullivan</h3>
+        <span class="meta">August 1998 – November 2000 | St. Louis, MO</span>
+      </div>
+      <ul><li>Developed web applications with IIS, ASP and SQL Server.</li></ul>
+    </article>
+
+    <article class="job short">
+      <div class="job-head">
+        <h3>Software Developer, Stockell Healthcare Systems</h3>
+        <span class="meta">May 1996 – August 1998 | St. Louis, MO</span>
+      </div>
+      <ul><li>Helped develop InsightCS, a complete hospital management system, covering front end, stored procedures and
+        reporting (Visual C++, PowerBuilder, SQL Server).</li></ul>
+    </article>
+  </section>
+
+  <section class="short">
+    <h2>Personal project</h2>
+    <h3><a href="https://linklens.bbittiker-cloud.com">LinkLens</a></h3>
+    <p>A URL shortener that runs at the network edge on Cloudflare Workers, with a Next.js dashboard, click statistics,
+    custom links, QR codes and GitHub sign-in. Includes rate limiting, URL safety checks, abuse reporting and browser tests
+    in CI. Built with TypeScript, Workers KV, D1, Analytics Engine and Drizzle ORM.</p>
+  </section>
+
+  <section class="short">
+    <h2>Education</h2>
+    <p><strong>BS, Management Information Systems</strong>, <a href="https://www.umsl.edu">University of Missouri–St. Louis</a>, May 1996</p>
+  </section>
+</main>
+</body>
+</html>
